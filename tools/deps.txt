@@ -1,0 +1,10 @@
+# All-in-One Pro dependency set (compile-time classpath, resolved without Gradle)
+androidx.compose.ui:ui-android:1.7.5
+androidx.compose.foundation:foundation-android:1.7.5
+androidx.compose.material3:material3-android:1.3.1
+androidx.compose.material:material-icons-core-android:1.7.5
+androidx.activity:activity-compose:1.9.3
+androidx.core:core-ktx:1.13.1
+androidx.lifecycle:lifecycle-runtime-ktx:2.8.7
+androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1
